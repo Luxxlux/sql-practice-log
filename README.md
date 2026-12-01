@@ -3,15 +3,16 @@
 My worked exercises and activities while learning SQL, mostly in **PostgreSQL**.
 Each file holds the queries I wrote for one book chapter or lab. I note my answers to the book's questions in comments.
 
-The main track is **_SQL for Data Analytics_ (Packt)**, which I'm working through chapter by chapter.
+The main track is **_SQL for Data Analytics_, 4th edition (Packt)** by Jun Shan, Haibin Li, Matt Goldwasser, Upom Malik and Benjamin Johnston, which I'm working through chapter by chapter.
 It uses the book's `sqlda` sample database: a vehicle company's customers, products, sales, dealerships, salespeople and marketing emails.
 
 ## Repository layout
 
 ```
 sql-for-data-analytics/   main track: one file per chapter (chNN_topic.sql)
-practical-sql/            earlier chapters from "Practical SQL" (teachers, US census data)
-university-labs/          MySQL labs from CSCM759 Databases & Web Apps (Swansea University)
+interview-practice/       SQL interview problems, one file per problem
+archive/practical-sql/    earlier chapters from "Practical SQL" (not continuing)
+archive/university-labs/  MySQL labs from CSCM759 Databases & Web Apps (Swansea University)
 _chapter_template.sql     starting point for each new chapter
 ```
 
@@ -28,7 +29,10 @@ _chapter_template.sql     starting point for each new chapter
 | 8 | [ch08_aggregate_functions.sql](sql-for-data-analytics/ch08_aggregate_functions.sql) | `COUNT` / `SUM` / `AVG` / `MIN` / `MAX`, `GROUP BY`, `HAVING`, medians with `PERCENTILE_CONT` |
 | 9 | [ch09_window_functions.sql](sql-for-data-analytics/ch09_window_functions.sql) | `OVER (PARTITION BY ... ORDER BY ...)`, running totals, 7- and 30-day moving windows, `NTILE` deciles |
 | 10 | [ch10_performant_sql.sql](sql-for-data-analytics/ch10_performant_sql.sql) | Reading query plans with `EXPLAIN` / `EXPLAIN ANALYZE`; B-tree vs hash indexes and when the planner uses them |
-| 11+ | _to do_ | Remaining chapters go here as I finish them |
+| 11 | _to do_ | Complex data types: JSON and arrays |
+| 12 | _to do_ | Dates, text and geospatial data |
+| 13 | _to do_ | Inferential statistics with SQL |
+| 14 | _to do_ | Case study |
 
 ### Highlights
 
@@ -36,14 +40,20 @@ _chapter_template.sql     starting point for each new chapter
 - **Ch 10, Activity 10:** compares `EXPLAIN ANALYZE` timings for the same query before and after adding a B-tree index on `sales.customer_id`.
 - **Ch 8, Activity 8:** answers business questions (unit sales, revenue by state, states above $10M) with joins, `GROUP BY` and `HAVING`.
 
-## Other practice
+## Interview practice
 
-**Practical SQL** (`practical-sql/`)
+SQL interview problems live in [`interview-practice/`](interview-practice/), one file per problem (copy `interview-practice/_template.sql`). The log of solved problems is in [interview-practice/README.md](interview-practice/README.md).
+
+## Archive
+
+Older practice kept for reference, not part of the main track.
+
+**Practical SQL** (`archive/practical-sql/`)
 - Ch 3: exploring data with `SELECT`, `DISTINCT`, `ORDER BY` and `WHERE` on a teachers table
 - Ch 4: character, number, serial / identity and date-time types
 - Ch 5: importing US Census county estimates with `COPY`
 
-**University labs** (`university-labs/`, MySQL)
+**University labs** (`archive/university-labs/`, MySQL)
 - Lab 2: `SELECT` queries on a stock-portfolio schema
 - Lab 3: creating tables with primary keys, foreign keys and constraints; `ALTER TABLE`; inserting test data
 
@@ -51,7 +61,7 @@ _chapter_template.sql     starting point for each new chapter
 
 1. Copy `_chapter_template.sql` to `sql-for-data-analytics/chNN_short_topic.sql`, using a two-digit chapter number and a lowercase topic.
 2. Add one `-- Exercise N.x` / `-- Activity N` heading per task. Put the queries under it, and my answers to the book's questions as comments.
-3. Add a row to the progress table above.
+3. Replace the chapter's _to do_ row in the progress table above with the file link and what I practised.
 4. Commit with a message like `Ch 11: complex data types`.
 
 ## Running the queries
