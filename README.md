@@ -29,7 +29,7 @@ _chapter_template.sql     starting point for each new chapter
 | 8 | [ch08_aggregate_functions.sql](sql-for-data-analytics/ch08_aggregate_functions.sql) | `COUNT` / `SUM` / `AVG` / `MIN` / `MAX`, `GROUP BY`, `HAVING`, medians with `PERCENTILE_CONT` |
 | 9 | [ch09_window_functions.sql](sql-for-data-analytics/ch09_window_functions.sql) | `OVER (PARTITION BY ... ORDER BY ...)`, running totals, 7- and 30-day moving windows, `NTILE` deciles |
 | 10 | [ch10_performant_sql.sql](sql-for-data-analytics/ch10_performant_sql.sql) | Reading query plans with `EXPLAIN` / `EXPLAIN ANALYZE`; B-tree vs hash indexes and when the planner uses them |
-| 11 | _to do_ | Processing JSON and Arrays |
+| 11 | [ch11_processing_json_and_arrays.sql](sql-for-data-analytics/ch11_processing_json_and_arrays.sql) | `row_to_json`; the `->` and `#>` operators; filtering JSONB with `@>`; listing keys with `jsonb_object_keys` |
 | 12 | _to do_ | Advanced Data Types: Date, Text, and Geospatial |
 | 13 | _to do_ | Inferential Statistics Using SQL |
 | 14 | _to do_ | A Case Study for Analytics Using SQL |
